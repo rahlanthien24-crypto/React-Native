@@ -29,25 +29,26 @@
 ## 5. Hình ảnh minh chứng
 
 ### Code App.js
-![App](IMEGA/01_App.png)
+![App](images1/01_App.png)
 
 ### Code DeckCard.js
-![DeckCard](IMEGA/02_DeckCard.png)
+![DeckCard](images1/02_DeckCard.png)
 
 ### Code Flashcard.js
-![Flashcard](IMEGA/03_Flashcard.png)
+![Flashcard](images1/03_Flashcard.png)
 
 ### Code ProgressBar.js
-![ProgressBar](IMEGA/04_ProgressBar.png)
+![ProgressBar](images1/04_ProgressBar.png)
 
 ### Code StudyControls.js
-![StudyControls](IMEGA/05_StudyControls.png)
+![StudyControls](images1/05_StudyControls.png)
 
 ### Code ResultSummary.js
-![ResultSummary](IMEGA/06_ResultSummary.png)
+![ResultSummary](images1/06_ResultSummary.png)
 
 ### Code vocabulary.js
-![Vocabulary](IMEGA/07_Vocabulary.png)
+![Vocabulary](images1/07_Vocabulary.png)
 
 ### Giao diện ứng dụng
-![Giao diện](IMEGA/08_GiaoDien.png)
+![Giao diện](images1/08_GiaoDien.png)
+
