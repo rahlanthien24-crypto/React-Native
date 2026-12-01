@@ -11,7 +11,7 @@
 ## 2. Link ứng dụng Expo
 
 - Tên ứng dụng: ClipboardApp
-- Link Expo: DÁN_LINK_EXPO_CỦA_BẠN_VÀO_ĐÂY
+- Link Expo: https://snack.expo.dev/@rahlanthien/clipboardapp
 
 ## 3. Mục tiêu bài tập
 
