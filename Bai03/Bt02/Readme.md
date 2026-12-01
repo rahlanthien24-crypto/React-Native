@@ -11,8 +11,7 @@
 ## 2. Link ứng dụng Expo
 
 - Tên ứng dụng: ClipboardApp
-- Link Expo: https://snack.expo.dev/@rahlanthien/clipboardapp
-
+- Link Expo: https://snack.expo.dev/@rahlanthien/mad-violet-hummus
 ## 3. Mục tiêu bài tập
 
 Xây dựng ứng dụng quản lý văn bản sử dụng Clipboard API
