@@ -7,12 +7,10 @@
 - Lớp: CD-CNT18A
 - Môn học: React Native
 - Bài 3: Sử dụng các API
-
 ## 2. Link ứng dụng Expo
 
 - Tên ứng dụng: ScreenApp
-- Link Expo: DÁN_LINK_EXPO_TẠI_ĐÂY
-
+- Link Expo: https://snack.expo.dev/@rahlanthien/screenapp
 ## 3. Mục tiêu bài tập
 
 Vận dụng useWindowDimensions() trong React Native
