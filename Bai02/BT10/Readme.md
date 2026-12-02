@@ -16,25 +16,24 @@
 
 ## 3. Mục tiêu bài tập
 
-Xây dựng ứng dụng mua sắm bánh kem nhiều màn hình,
-sử dụng Redux để quản lý trạng thái giỏ hàng chung
-và đồng bộ dữ liệu giữa các màn hình.
+Xây dựng ứng dụng mua sắm nhiều màn hình,
+sử dụng Redux để quản lý trạng thái giỏ hàng
+và đồng bộ dữ liệu giữa các component.
 
 ## 4. Các chức năng thực hiện
 
 - Hiển thị danh sách 8 sản phẩm bánh kem.
-- Xem chi tiết từng sản phẩm.
+- Xem chi tiết sản phẩm.
 - Tìm kiếm sản phẩm theo tên.
 - Thêm sản phẩm vào giỏ hàng.
-- Tăng và giảm số lượng sản phẩm.
+- Tăng, giảm số lượng sản phẩm.
 - Xóa sản phẩm khỏi giỏ hàng.
 - Tự động tính tổng số lượng và tổng tiền.
 - Hiển thị số lượng trên biểu tượng giỏ hàng.
-- Sử dụng Redux để quản lý trạng thái giỏ hàng.
-- Giữ dữ liệu giỏ hàng khi chuyển màn hình.
+- Sử dụng Redux quản lý dữ liệu giỏ hàng.
+- Giữ trạng thái giỏ hàng khi chuyển màn hình.
 - Thanh toán giả lập.
 - Hiển thị thông báo đặt hàng thành công.
-- Hiển thị thông tin sinh viên.
 
 ## 5. Công nghệ sử dụng
 
@@ -61,11 +60,12 @@ ShoppingApp/
 └── store.js
 ```
 
-## 7. Mã nguồn các component
+## 7. Hình ảnh mã nguồn
 
 ### 7.1. App.js
 
-Điều hướng các màn hình và kết nối Redux Provider.
+Xây dựng giao diện chính, điều hướng màn hình
+và kết nối Redux Provider.
 
 ![App](IMAGE/01_App.png)
 
@@ -77,14 +77,14 @@ Hiển thị số lượng sản phẩm trên biểu tượng giỏ hàng.
 
 ### 7.3. CartItem.js
 
-Hiển thị sản phẩm trong giỏ hàng, hỗ trợ tăng,
-giảm số lượng và xóa sản phẩm.
+Hiển thị sản phẩm trong giỏ hàng.
+Hỗ trợ tăng, giảm số lượng và xóa sản phẩm.
 
 ![CartItem](IMAGE/03_CartItem.png)
 
 ### 7.4. CartSummary.js
 
-Tính tổng số lượng và tổng tiền tự động.
+Tự động tính tổng số lượng và tổng tiền.
 
 ![CartSummary](IMAGE/04_CartSummary.png)
 
@@ -96,7 +96,7 @@ Hiển thị hình ảnh, tên, giá và nút thêm sản phẩm.
 
 ### 7.6. ProductDetail.js
 
-Hiển thị thông tin chi tiết của sản phẩm.
+Hiển thị thông tin chi tiết sản phẩm.
 
 ![ProductDetail](IMAGE/06_ProductDetail.png)
 
@@ -108,8 +108,7 @@ Chứa dữ liệu 8 sản phẩm bánh kem.
 
 ### 7.8. cartSlice.js
 
-Quản lý các thao tác thêm, tăng, giảm,
-xóa sản phẩm và làm trống giỏ hàng.
+Quản lý trạng thái giỏ hàng bằng Redux Toolkit.
 
 ![CartSlice](IMAGE/08_CartSlice.png)
 
@@ -119,74 +118,15 @@ Cấu hình Redux Store để quản lý trạng thái chung.
 
 ![Store](IMAGE/09_Store.png)
 
-## 8. Hình ảnh giao diện và chức năng
+## 8. Giao diện ứng dụng
 
-### 8.1. Giao diện trang chủ
+Giao diện THIÊN CAKE SHOP được thiết kế
+với màu hồng pastel, hình ảnh sản phẩm,
+giá tiền và các nút chức năng mua sắm.
 
-![TrangChu](IMAGE/10_GiaoDienTrangChu.png)
+![GiaoDien](IMAGE/10_GiaoDien.png)
 
-### 8.2. Danh sách sản phẩm
-
-![DanhSachSanPham](IMAGE/11_GiaoDienDanhSachSanPham.png)
-
-### 8.3. Chi tiết sản phẩm
-
-![ChiTietSanPham](IMAGE/12_GiaoDienChiTietSanPham.png)
-
-### 8.4. Thêm sản phẩm vào giỏ hàng
-
-![ThemGioHang](IMAGE/13_GiaoDienThemGioHang.png)
-
-### 8.5. Hiển thị số lượng trên CartBadge
-
-![CartBadge](IMAGE/14_GiaoDienCartBadge.png)
-
-### 8.6. Giao diện giỏ hàng
-
-![GioHang](IMAGE/15_GiaoDienGioHang.png)
-
-### 8.7. Tăng số lượng sản phẩm
-
-![TangSoLuong](IMAGE/16_GiaoDienTangSoLuong.png)
-
-### 8.8. Giảm số lượng sản phẩm
-
-![GiamSoLuong](IMAGE/17_GiaoDienGiamSoLuong.png)
-
-### 8.9. Xóa sản phẩm khỏi giỏ hàng
-
-![XoaSanPham](IMAGE/18_GiaoDienXoaSanPham.png)
-
-### 8.10. Tính tổng số lượng và tổng tiền
-
-![TongTien](IMAGE/19_GiaoDienTongTien.png)
-
-### 8.11. Kiểm tra trạng thái Redux
-
-![KiemTraRedux](IMAGE/20_GiaoDienKiemTraRedux.png)
-
-### 8.12. Giao diện thanh toán
-
-![ThanhToan](IMAGE/21_GiaoDienThanhToan.png)
-
-### 8.13. Đặt hàng thành công
-
-![DatHangThanhCong](IMAGE/22_GiaoDienDatHangThanhCong.png)
-
-### 8.14. Giỏ hàng trống sau thanh toán
-
-![GioHangTrong](IMAGE/23_GiaoDienGioHangTrong.png)
-
-### 8.15. Giao diện thông tin cá nhân
-
-![CaNhan](IMAGE/24_GiaoDienCaNhan.png)
-
-## 9. Quản lý trạng thái bằng Redux
-
-Ứng dụng sử dụng Redux Toolkit để quản lý
-dữ liệu giỏ hàng tập trung.
-
-Các action chính:
+## 9. Quản lý trạng thái Redux
 
 | Action | Chức năng |
 |---|---|
@@ -196,38 +136,34 @@ Các action chính:
 | removeFromCart | Xóa sản phẩm |
 | clearCart | Làm trống giỏ hàng |
 
-Sử dụng useSelector để lấy dữ liệu từ Redux Store
-và useDispatch để thực hiện các action.
+Sử dụng useSelector để lấy dữ liệu
+và useDispatch để cập nhật trạng thái Redux.
 
 ## 10. Các component bắt buộc
 
 | Component | Chức năng |
 |---|---|
-| ProductCard | Thẻ sản phẩm |
+| ProductCard | Hiển thị sản phẩm |
 | ProductDetail | Chi tiết sản phẩm |
 | CartItem | Quản lý sản phẩm trong giỏ |
 | CartBadge | Hiển thị số lượng sản phẩm |
 | CartSummary | Tính tổng số lượng và tổng tiền |
 
-## 11. Hướng dẫn chạy ứng dụng
+## 11. Hướng dẫn chạy
 
-1. Truy cập link Expo Snack ở mục 2.
+1. Truy cập link Expo Snack.
 2. Chọn Web, Android hoặc iOS.
-3. Chờ ứng dụng tải giao diện.
-4. Chọn sản phẩm và thêm vào giỏ hàng.
-5. Kiểm tra các chức năng tăng, giảm và xóa.
+3. Xem danh sách sản phẩm.
+4. Thêm sản phẩm vào giỏ hàng.
+5. Kiểm tra tăng, giảm và xóa sản phẩm.
 6. Thực hiện thanh toán giả lập.
-
-Ứng dụng chỉ mô phỏng quá trình đặt hàng,
-không thực hiện giao dịch thanh toán thật.
 
 ## 12. Kết luận
 
-Bài thực hành vận dụng React Native và Redux
+Bài thực hành giúp vận dụng React Native và Redux
 để xây dựng ứng dụng mua sắm nhiều màn hình,
-quản lý trạng thái giỏ hàng tập trung và
-đồng bộ dữ liệu giữa các component.
+quản lý trạng thái giỏ hàng và đồng bộ dữ liệu
+giữa các component.
 
-Ứng dụng THIÊN CAKE SHOP được thiết kế với
-giao diện màu hồng pastel, dễ sử dụng và
-hướng đến đầy đủ các yêu cầu của bài thực hành.
+Ứng dụng được thiết kế theo chủ đề THIÊN CAKE SHOP
+và hướng đến đầy đủ các yêu cầu của bài thực hành.
