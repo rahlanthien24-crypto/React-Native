@@ -48,16 +48,18 @@ và đồng bộ dữ liệu giữa các màn hình.
 
 ## 6. Cấu trúc mã nguồn
 
-    ShoppingApp/
-    ├── App.js
-    ├── CartBadge.js
-    ├── CartItem.js
-    ├── CartSummary.js
-    ├── ProductCard.js
-    ├── ProductDetail.js
-    ├── products.js
-    ├── cartSlice.js
-    └── store.js
+```text
+ShoppingApp/
+├── App.js
+├── CartBadge.js
+├── CartItem.js
+├── CartSummary.js
+├── ProductCard.js
+├── ProductDetail.js
+├── products.js
+├── cartSlice.js
+└── store.js
+```
 
 ## 7. Mã nguồn các component
 
@@ -65,119 +67,119 @@ và đồng bộ dữ liệu giữa các màn hình.
 
 Điều hướng các màn hình và kết nối Redux Provider.
 
-![App](images/01_App.png)
+![App](IMAGE/01_App.png)
 
 ### 7.2. CartBadge.js
 
 Hiển thị số lượng sản phẩm trên biểu tượng giỏ hàng.
 
-![CartBadge](images/02_CartBadge.png)
+![CartBadge](IMAGE/02_CartBadge.png)
 
 ### 7.3. CartItem.js
 
 Hiển thị sản phẩm trong giỏ hàng, hỗ trợ tăng,
 giảm số lượng và xóa sản phẩm.
 
-![CartItem](images/03_CartItem.png)
+![CartItem](IMAGE/03_CartItem.png)
 
 ### 7.4. CartSummary.js
 
 Tính tổng số lượng và tổng tiền tự động.
 
-![CartSummary](images/04_CartSummary.png)
+![CartSummary](IMAGE/04_CartSummary.png)
 
 ### 7.5. ProductCard.js
 
 Hiển thị hình ảnh, tên, giá và nút thêm sản phẩm.
 
-![ProductCard](images/05_ProductCard.png)
+![ProductCard](IMAGE/05_ProductCard.png)
 
 ### 7.6. ProductDetail.js
 
 Hiển thị thông tin chi tiết của sản phẩm.
 
-![ProductDetail](images/06_ProductDetail.png)
+![ProductDetail](IMAGE/06_ProductDetail.png)
 
 ### 7.7. products.js
 
 Chứa dữ liệu 8 sản phẩm bánh kem.
 
-![Products](images/07_Products.png)
+![Products](IMAGE/07_Products.png)
 
 ### 7.8. cartSlice.js
 
 Quản lý các thao tác thêm, tăng, giảm,
 xóa sản phẩm và làm trống giỏ hàng.
 
-![CartSlice](images/08_CartSlice.png)
+![CartSlice](IMAGE/08_CartSlice.png)
 
 ### 7.9. store.js
 
 Cấu hình Redux Store để quản lý trạng thái chung.
 
-![Store](images/09_Store.png)
+![Store](IMAGE/09_Store.png)
 
 ## 8. Hình ảnh giao diện và chức năng
 
 ### 8.1. Giao diện trang chủ
 
-![TrangChu](images/10_GiaoDienTrangChu.png)
+![TrangChu](IMAGE/10_GiaoDienTrangChu.png)
 
 ### 8.2. Danh sách sản phẩm
 
-![DanhSachSanPham](images/11_GiaoDienDanhSachSanPham.png)
+![DanhSachSanPham](IMAGE/11_GiaoDienDanhSachSanPham.png)
 
 ### 8.3. Chi tiết sản phẩm
 
-![ChiTietSanPham](images/12_GiaoDienChiTietSanPham.png)
+![ChiTietSanPham](IMAGE/12_GiaoDienChiTietSanPham.png)
 
 ### 8.4. Thêm sản phẩm vào giỏ hàng
 
-![ThemGioHang](images/13_GiaoDienThemGioHang.png)
+![ThemGioHang](IMAGE/13_GiaoDienThemGioHang.png)
 
 ### 8.5. Hiển thị số lượng trên CartBadge
 
-![CartBadge](images/14_GiaoDienCartBadge.png)
+![CartBadge](IMAGE/14_GiaoDienCartBadge.png)
 
 ### 8.6. Giao diện giỏ hàng
 
-![GioHang](images/15_GiaoDienGioHang.png)
+![GioHang](IMAGE/15_GiaoDienGioHang.png)
 
 ### 8.7. Tăng số lượng sản phẩm
 
-![TangSoLuong](images/16_GiaoDienTangSoLuong.png)
+![TangSoLuong](IMAGE/16_GiaoDienTangSoLuong.png)
 
 ### 8.8. Giảm số lượng sản phẩm
 
-![GiamSoLuong](images/17_GiaoDienGiamSoLuong.png)
+![GiamSoLuong](IMAGE/17_GiaoDienGiamSoLuong.png)
 
 ### 8.9. Xóa sản phẩm khỏi giỏ hàng
 
-![XoaSanPham](images/18_GiaoDienXoaSanPham.png)
+![XoaSanPham](IMAGE/18_GiaoDienXoaSanPham.png)
 
 ### 8.10. Tính tổng số lượng và tổng tiền
 
-![TongTien](images/19_GiaoDienTongTien.png)
+![TongTien](IMAGE/19_GiaoDienTongTien.png)
 
 ### 8.11. Kiểm tra trạng thái Redux
 
-![KiemTraRedux](images/20_GiaoDienKiemTraRedux.png)
+![KiemTraRedux](IMAGE/20_GiaoDienKiemTraRedux.png)
 
 ### 8.12. Giao diện thanh toán
 
-![ThanhToan](images/21_GiaoDienThanhToan.png)
+![ThanhToan](IMAGE/21_GiaoDienThanhToan.png)
 
 ### 8.13. Đặt hàng thành công
 
-![DatHangThanhCong](images/22_GiaoDienDatHangThanhCong.png)
+![DatHangThanhCong](IMAGE/22_GiaoDienDatHangThanhCong.png)
 
 ### 8.14. Giỏ hàng trống sau thanh toán
 
-![GioHangTrong](images/23_GiaoDienGioHangTrong.png)
+![GioHangTrong](IMAGE/23_GiaoDienGioHangTrong.png)
 
 ### 8.15. Giao diện thông tin cá nhân
 
-![CaNhan](images/24_GiaoDienCaNhan.png)
+![CaNhan](IMAGE/24_GiaoDienCaNhan.png)
 
 ## 9. Quản lý trạng thái bằng Redux
 
