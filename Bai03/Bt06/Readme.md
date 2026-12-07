@@ -113,17 +113,11 @@ Sử dụng `Alert.alert()` để xác nhận xóa trên điện thoại. Ở b�
 
 ## 7. Hướng dẫn chạy ứng dụng
 
-### 7.1. Mở Expo Snack
-
-Truy cập:
-
-https://snack.expo.dev
-
-### 7.2. Tên ứng dụng
+### 7.1. Tên ứng dụng
 
 **OfflineNoteApp**
 
-### 7.3. Cài đặt thư viện
+### 7.2. Cài đặt thư viện
 
 Ứng dụng đã được thực hiện trên Expo Snack SDK 56.
 
@@ -132,7 +126,7 @@ Các thư viện cần thiết:
     @react-native-async-storage/async-storage
     expo-clipboard
 
-### 7.4. Chạy ứng dụng
+### 7.3. Chạy ứng dụng
 
 1. Mở Expo Snack.
 2. Mở file `App.js`.
@@ -140,7 +134,7 @@ Các thư viện cần thiết:
 4. Chọn Web để chạy ứng dụng trên trình duyệt.
 5. Có thể sử dụng Expo Go để chạy trên điện thoại.
 
-### 7.5. Link ứng dụng Expo Snack
+### 7.4. Link ứng dụng Expo Snack
 
 **Link OfflineNoteApp:**
 
