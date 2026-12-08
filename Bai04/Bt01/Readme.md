@@ -103,9 +103,6 @@ SettingsApp là ứng dụng cài đặt cá nhân được xây dựng bằng R
 ### Ảnh 11 – Code khôi phục dữ liệu
 ![Ảnh 11](images/11_CodeKhoiPhucDuLieu.png)
 
-### Ảnh 12 – Code khôi phục mặc định
-![Ảnh 12](images/12_CodeKhoiPhucMacDinh.png)
-
 ## 8. Kết quả kiểm thử
 
 Ứng dụng đã được kiểm tra các thao tác nhập thông tin, thay đổi ngôn ngữ, cỡ chữ, giao diện, thông báo, lưu cài đặt và khôi phục mặc định.
