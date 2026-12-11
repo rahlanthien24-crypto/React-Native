@@ -94,6 +94,14 @@ Nhấn nút **ĐẶT LẠI GIỎ HÀNG**, hệ thống đưa tổng số lượn
 ![Đặt lại giỏ hàng](images/05_DatLaiGioHang.png)
 
 
+### Ảnh 06 – Code danh sách sản phẩm
+
+Mã nguồn khai báo thư viện React Native và danh sách sản phẩm của ứng dụng THIÊN SHOES.
+
+![Code danh sách sản phẩm](images/06_CodeSanPham.png)
+
+
+
 ## 7. Kết quả đạt được
 
 - Hoàn thành giao diện ứng dụng cửa hàng giày bằng React Native.
