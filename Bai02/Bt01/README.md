@@ -93,16 +93,8 @@ Nhấn nút **ĐẶT LẠI GIỎ HÀNG**, hệ thống đưa tổng số lượn
 
 ![Đặt lại giỏ hàng](images/05_DatLaiGioHang.png)
 
-## 7. Hướng dẫn chạy ứng dụng
 
-1. Truy cập https://snack.expo.dev/.
-2. Mở ứng dụng MyApp_V2 bằng đường link Expo Snack.
-3. Chọn Web, Android hoặc iOS để chạy thử.
-4. Nhấn nút `+` và `−` để thay đổi số lượng sản phẩm.
-5. Cuộn xuống cuối để xem tổng tiền.
-6. Nhấn **ĐẶT LẠI GIỎ HÀNG** để khôi phục trạng thái ban đầu.
-
-## 8. Kết quả đạt được
+## 7. Kết quả đạt được
 
 - Hoàn thành giao diện ứng dụng cửa hàng giày bằng React Native.
 - Sử dụng các Component để tổ chức giao diện.
@@ -111,7 +103,7 @@ Nhấn nút **ĐẶT LẠI GIỎ HÀNG**, hệ thống đưa tổng số lượn
 - Kiểm thử thành công chức năng tăng, giảm và đặt lại giỏ hàng.
 - Chạy ứng dụng trên Expo Snack.
 
-## 9. Kết luận
+## 8. Kết luận
 
 Qua bài thực hành, em đã vận dụng kiến thức React Native để xây dựng ứng dụng MyApp_V2 – THIÊN SHOES.
 
