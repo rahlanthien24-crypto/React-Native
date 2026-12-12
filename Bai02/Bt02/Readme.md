@@ -15,7 +15,7 @@ LearningApp là ứng dụng học tập được xây dựng bằng React Nativ
 ## 2. Link ứng dụng Expo
 
 - **Tên ứng dụng:** LearningApp
-- **Link Expo Snack:** https://snack.expo.dev/@rahlanthien/24bd37
+- **Link Expo Snack:** (https://snack.expo.dev/@rahlanthien/learningapp)
 
 ## 3. Cấu trúc các Component
 
