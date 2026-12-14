@@ -14,7 +14,7 @@ ProductApp là ứng dụng bán đồ uống được xây dựng bằng React 
 ## 2. Link ứng dụng Expo Snack
 
 - **Tên ứng dụng:** ProductApp
-- **Link Expo Snack:** [Dán link Expo Snack đã lưu tại đây]
+- **Link Expo Snack:**(https://snack.expo.dev/@rahlanthien/productapp)
 
 ## 3. Các chức năng chính
 
